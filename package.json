@@ -1,0 +1,11 @@
+{
+  "name": "rover-navigation",
+  "version": "1.0.0",
+  "description": "Moon plateau rover navigation system",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js input.txt",
+    "test": "node tests/rover.test.js"
+  },
+  "license": "ISC"
+}
